@@ -1,0 +1,20 @@
+# Agent et outils
+langgraph>=1.0
+langchain>=1.0
+langchain-openai>=1.0
+mcp==1.30.0
+langchain-mcp-adapters==0.3.2
+
+# Données et visualisation
+duckdb
+pandas
+plotly
+
+# Interface
+streamlit>=1.67
+requests
+
+# Notebook
+jupyter
+ipykernel
+nest_asyncio
